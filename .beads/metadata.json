@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "rs_cloudtrail_baseline",
+  "project_id": "e5602115-0b58-4cd9-b454-b6377e6d51ca"
+}
